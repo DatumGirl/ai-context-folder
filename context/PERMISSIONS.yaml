@@ -1,0 +1,24 @@
+# Permissions apply to agents using ctxfolder.
+# Humans maintain the locked core through normal, reviewed Git commits.
+# Unlisted files are read-only. If several rules match, the strictest one wins.
+version: 1
+default: read-only
+
+limits:
+  root_max_words: 220
+  root_max_lines: 30
+
+permissions:
+  AGENTS.md: read-only
+  CLAUDE.md: read-only
+  GEMINI.md: read-only
+  PERMISSIONS.yaml: read-only
+  brand/**: read-only
+  product/**: read-only
+  audience/**: read-only
+  examples/**: read-only
+  lessons/lessons.md: append-only
+  drafts/**: editable
+  drafts/README.md: read-only
+  proposals/**: editable
+  proposals/README.md: read-only

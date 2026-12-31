@@ -1,0 +1,40 @@
+[
+  {
+    "id": "social-ad",
+    "prompt": "Write a social ad inviting tea-curious beginners to try our Starter Sampler.",
+    "expected_files": [
+      "examples/ad.md",
+      "audience/tea-curious-beginners.md"
+    ]
+  },
+  {
+    "id": "welcome-email",
+    "prompt": "Write a welcome email for a new customer.",
+    "expected_files": [
+      "examples/email.md"
+    ]
+  },
+  {
+    "id": "getting-started-faq",
+    "prompt": "Answer a question: do I need special equipment to brew loose-leaf tea?",
+    "expected_files": [
+      "examples/faq.md",
+      "product/facts.md"
+    ]
+  },
+  {
+    "id": "pricing",
+    "prompt": "Explain the Starter Sampler and free shipping threshold in two sentences.",
+    "expected_files": [
+      "product/facts.md"
+    ]
+  },
+  {
+    "id": "product-spotlight",
+    "prompt": "Write a short description for Morning Mist green tea.",
+    "expected_files": [
+      "brand/voice.md",
+      "AGENTS.md"
+    ]
+  }
+]
